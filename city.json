@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "name": "강남구",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/starfield.jpg",
+    "spots": [
+      {
+        "id": 1,
+        "districtId": 1,
+        "name": "별마당 도서관",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/starfield.jpg",
+        "category": "문화 공간",
+        "description": "높은 서가와 다양한 책이 있는 개방형 문화 공간입니다. 독서와 휴식을 즐기기 좋은 장소입니다.",
+        "address": "서울 강남구 삼성동"
+      },
+      {
+        "id": 2,
+        "districtId": 1,
+        "name": "봉은사",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/bongeunsa.jpg",
+        "category": "사찰",
+        "description": "복잡한 도심 속에서 고즈넉한 분위기와 전통 건축물을 감상할 수 있는 사찰입니다.",
+        "address": "서울 강남구 삼성동"
+      },
+      {
+        "id": 3,
+        "districtId": 1,
+        "name": "선정릉",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/seonjeongneung.jpg",
+        "category": "역사 유적",
+        "description": "조선 왕릉의 역사와 자연을 함께 느낄 수 있는 장소입니다. 조용한 산책을 즐기기 좋습니다.",
+        "address": "서울 강남구 삼성동"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "용산구",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/itaewon.jpg",
+    "spots": [
+      {
+        "id": 4,
+        "districtId": 2,
+        "name": "이태원",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/itaewon.jpg",
+        "category": "거리",
+        "description": "다양한 나라의 음식과 문화를 경험할 수 있는 개성 넘치는 거리입니다.",
+        "address": "서울 용산구 이태원동"
+      },
+      {
+        "id": 5,
+        "districtId": 2,
+        "name": "국립중앙박물관",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/national_museum.jpg",
+        "category": "박물관",
+        "description": "우리나라의 역사와 문화유산을 다양한 전시를 통해 만나볼 수 있는 박물관입니다.",
+        "address": "서울 용산구 용산동6가"
+      },
+      {
+        "id": 6,
+        "districtId": 2,
+        "name": "용리단길",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/yongridan.jpg",
+        "category": "카페 · 맛집 거리",
+        "description": "개성 있는 카페와 맛집, 감성적인 소품 가게가 모여 있는 거리입니다. 골목을 걸으며 다양한 공간을 즐길 수 있습니다.",
+        "address": "서울 용산구 한강로동 일대"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "마포구",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/hongdae.jpg",
+    "spots": [
+      {
+        "id": 7,
+        "districtId": 3,
+        "name": "홍대 거리",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/hongdae.jpg",
+        "category": "거리",
+        "description": "거리 공연과 개성 있는 상점, 카페를 만날 수 있는 활기찬 문화 거리입니다.",
+        "address": "서울 마포구 서교동 일대"
+      },
+      {
+        "id": 8,
+        "districtId": 3,
+        "name": "경의선 숲길",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/gyeongui_forest.jpg",
+        "category": "산책로",
+        "description": "옛 철길을 활용하여 조성한 도심 속 산책로입니다. 주변의 카페와 함께 여유로운 시간을 보낼 수 있습니다.",
+        "address": "서울 마포구 연남동 일대"
+      },
+      {
+        "id": 9,
+        "districtId": 3,
+        "name": "하늘공원",
+        "img_src": "https://raw.githubusercontent.com/yooinseo/assignment4/main/haneul_park.jpg",
+        "category": "공원",
+        "description": "넓은 억새밭과 아름다운 서울의 풍경을 감상할 수 있는 자연 친화적인 공원입니다.",
+        "address": "서울 마포구 상암동"
+      }
+    ]
+  }
+]
